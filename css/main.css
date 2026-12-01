@@ -4,7 +4,7 @@
     margin: 0;
     
     /* temporary to see elements borders */
-    border: 1px solid;  
+    border: 0px solid;  
 }
 
 html {
@@ -12,16 +12,23 @@ html {
 }
 
 .site-wrapper{
+    width: 100%;
+    max-width: 1000px;
+    margin: 0 auto;
     min-height: 100vh;
     display: flex;
-    flex-direction: column;
+    flex-direction: column; 
 }
 
 /* body */
 body {
     font-family: 'Arial', sans-serif;
-    background-color: #f5f5f5;
-    color: #333;
+    background-color: #232424;
+    background-image:
+    linear-gradient(to right, #6e73764d 1px, transparent 1px),
+    linear-gradient(to bottom, #6e73764d 1px, transparent 1px);
+    background-size: 40px 40px;
+    color: #FEFEFE;
     padding: 10px;
 }
 
@@ -29,7 +36,7 @@ body {
 /* links styles */
 a {
     text-decoration: none;
-
+    color: #fefefe
 }
 
 /* nav and header */
@@ -42,11 +49,25 @@ nav {
 /* navlinks */
 nav a {
     padding: 7px 7px 3px;
-    border: 2px solid #dc143c;
+    border: 2px solid #a65d4c;
     border-radius: 8px 8px 0 0;
     border-bottom: 0;
     text-decoration: none;
+    background-color: #a65d4c;
     line-height: 1.2;
+}
+
+nav a.open {
+    background-color: #232424;
+    border: 2px solid #6E7376;
+    border-bottom: 0;
+    margin-bottom: -2px;
+    z-index: 1;
+    position: relative;
+}
+
+nav a:hover {
+    background-color: #232424;
 }
 
 /* main styles */
@@ -54,7 +75,8 @@ main {
     max-width: 1000px;
     margin: 0 auto;
     padding: 20px;
-    border: 2px solid black;
+    border: 2px solid #6E7376;
+    background-color: #232424;
     border-radius: 0 0 5px 5px;
 }
 
@@ -62,4 +84,36 @@ h1 {
     display: block;
     text-align: center;
     line-height: 1;
+}
+
+.flex-box {
+    display: flex;
+    flex-wrap: nowrap;
+    border: 2px solid #6E7376;
+    background-color: #3A3B3B;
+    margin: 20px auto;
+    padding: 10px;
+    gap: 0 5rem;
+    justify-content: center;
+}
+
+.flex-box-content {
+    flex: 1 1 0;
+    height: 250px;
+    min-width: 0;
+}
+
+img.flex-box-content {
+    object-fit: contain;
+    box-shadow: none;
+    filter: drop-shadow(0 0 10px #222323);
+}
+
+.text-content {
+    background-color: #3a3b3b;
+    padding: 10px;
+}
+
+footer{
+    text-align:center;
 }
