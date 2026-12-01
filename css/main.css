@@ -66,9 +66,11 @@ nav a {
     border: 2px solid #a65d4c;
     border-radius: 8px 8px 0 0;
     border-bottom: 0;
+    text-align: center;
     text-decoration: none;
     background-color: #a65d4c;
     line-height: 1.2;
+    min-width: 75px;
 }
 
 nav a.open {
