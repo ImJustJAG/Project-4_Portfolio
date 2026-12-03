@@ -339,3 +339,156 @@ input {
     height: auto;
     border: 0;
 }
+
+/* media queries */
+
+@media (max-width: 700px) {
+    body {
+        padding: 8px;
+    }
+
+    .site-wrapper,
+    main {
+        width: 100%;
+    }
+
+    main {
+        padding: 14px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        gap: 0.5rem;
+    }
+
+    nav a {
+        flex: 1 1 70px;
+        min-width: 70px;
+    }
+
+    .flex-box {
+        flex-wrap: wrap;
+        gap: 0.75rem;
+        padding: 8px;
+    }
+
+    .flex-box-content {
+        flex: 1 1 100%;
+        height: auto;
+        min-width: 0;
+        max-width: 100%;
+    }
+
+    img.flex-box-content {
+        width: 100%;
+        max-height: 350px;
+    }
+
+    p.flex-box-content {
+        line-height: 1.5;
+    }
+
+    .cat-gallery {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 0.75rem;
+    }
+
+    .cat-gallery img.flex-box-content {
+        width: 100%;
+        height: auto;
+        max-height: none;
+    }
+
+    .contact-list {
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0.5rem;
+    }
+
+    .contact-list .contact-item {
+        flex: none;
+        width: 100%;
+        height: auto;
+        min-height: 120px;
+        padding: 0.5rem;
+    }
+
+    .contact-list .contact-icon {
+        width: 100%;
+        height: 100px;
+    }
+
+    .widget-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .steam-widget-container,
+    .youtube-widget-container {
+        flex: 1 1 auto;
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .steam-widget {
+        width: 100%;
+    }
+
+    .steam-widget-container p {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    .random-widget-row {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .random-widget-row > iframe {
+        width: 100%;
+        max-width: 100%;
+    }
+
+    #inch-calculator-icw {
+        max-width: 100%;
+    }
+
+    .friend-links a {
+        flex: 1 1 120px;
+        min-width: 0;
+        text-align: center;
+    }
+
+    .friend-links img {
+        max-width: 100%;
+        height: auto;
+    }
+
+    .accordion-panel {
+        padding: 0.75rem;
+    }
+
+    .accordion-trigger {
+        padding: 0.85em 1em;
+    }
+}
+
+@media (max-width: 460px) {
+    main {
+        padding: 10px;
+    }
+
+    h1 {
+        font-size: 1.65rem;
+    }
+
+    h2.about-txt {
+        font-size: 1.1rem;
+    }
+
+    .cat-gallery {
+        gap: 0.5rem;
+        padding: 6px;
+    }
+}
