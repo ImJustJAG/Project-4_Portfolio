@@ -2,9 +2,6 @@
 *{
     box-sizing: border-box;
     margin: 0;
-    
-    /* temporary to see elements borders */
-    border: 0px solid;  
 }
 
 html {
@@ -123,6 +120,10 @@ img.flex-box-content {
 
 p.flex-box-content {
     line-height: 1.5;
+}
+
+li {
+    margin-bottom: 8px;
 }
 
 .contact-list {
