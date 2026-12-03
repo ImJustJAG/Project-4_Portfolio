@@ -271,7 +271,6 @@ button {
   padding: 1em 1.5em;
 }
 
-/* For Edge bug https://developer.microsoft.com/en-us/microsoft-edge/platform/issues/4806035/ */
 .accordion-panel[hidden] {
   display: none;
 }
@@ -288,4 +287,28 @@ input {
   display: block;
   font-size: inherit;
   padding: 0.3em 0.5em;
+}
+
+/* steam widget styles */
+.steam-widget-container {
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 0.5rem;
+}
+
+.steam-widget-container p {
+    width: 410px;
+    margin: 0;
+    margin-left: 0.5rem;
+    font-size: 0.85rem;
+    padding: 0;
+    text-align: left;
+}
+
+.steam-widget {
+    display: block;
+    width: 410px;
+    height: 220px;
+    border: 0;
 }
