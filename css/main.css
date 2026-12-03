@@ -289,8 +289,15 @@ input {
   padding: 0.3em 0.5em;
 }
 
-/* steam widget styles */
+/* widget styles */
+.widget-container {
+    align-items: flex-start;
+    justify-content: flex-start;
+    gap: 1rem;
+}
+
 .steam-widget-container {
+    display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
@@ -310,5 +317,18 @@ input {
     display: block;
     width: 410px;
     height: 220px;
+    border: 0;
+}
+
+.youtube-widget-container {
+    flex: 1 1 0;
+    min-width: 0;
+}
+
+.youtube-widget-container iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    height: auto;
     border: 0;
 }
