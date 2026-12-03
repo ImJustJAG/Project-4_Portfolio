@@ -291,21 +291,26 @@ input {
 
 /* widget styles */
 .widget-container {
+    flex-wrap: wrap;
     align-items: flex-start;
     justify-content: flex-start;
     gap: 1rem;
 }
 
 .steam-widget-container {
+    flex: 0 1 410px;
     display: flex;
     flex-direction: column;
     align-items: flex-start;
     justify-content: flex-start;
     gap: 0.5rem;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .steam-widget-container p {
-    width: 410px;
+    width: 100%;
+    max-width: 410px;
     margin: 0;
     margin-left: 0.5rem;
     font-size: 0.85rem;
@@ -315,13 +320,14 @@ input {
 
 .steam-widget {
     display: block;
-    width: 410px;
+    width: 100%;
+    max-width: 410px;
     height: 220px;
     border: 0;
 }
 
 .youtube-widget-container {
-    flex: 1 1 0;
+    flex: 1 1 320px;
     min-width: 0;
 }
 
